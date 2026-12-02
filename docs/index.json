@@ -1,75 +1,75 @@
 {
-  "format": 1,
-  "title": {
-    "en": "Whale pet model badge",
-    "zh": "桌宠模型徽标"
-  },
-  "description": {
-    "en": "Badge extras for the dsh-pet whale pet: live model route status, one-click model switch, deep hide, cloud spend and account balance.",
-    "zh": "给 dsh-pet 鲸鱼娘桌宠的边条增强：模型路由实时状态、一键切换模型、深度隐藏、云端开销与账户余额。"
-  },
-  "metadata": {
-    "categories": {
-      "pet": {
-        "title": {
-          "en": "Pets",
-          "zh": "桌宠"
-        }
-      }
-    },
-    "labels": {
-      "model": {
-        "title": {
-          "en": "Model",
-          "zh": "模型"
-        }
-      },
-      "cost": {
-        "title": {
-          "en": "Cost",
-          "zh": "计费"
-        }
-      }
-    }
-  },
-  "plugins": [
-    {
-      "name": "dsh-pet-model-badge",
-      "title": {
-        "en": "Pet model badge",
-        "zh": "桌宠模型徽标"
-      },
-      "description": {
-        "en": "Shows which model the whale pet is really using, switches it in one click, deep-hides the pet, and meters the cloud spend it causes.",
-        "zh": "显示鲸鱼娘真正在用的模型、一键切换、深度隐藏，并计量它造成的云端开销。"
-      },
-      "icon": "icons/dsh-pet-model-badge.svg",
-      "author": "liu007my",
-      "homepage": "https://github.com/liu007my/dsh-pet-model-badge#readme",
-      "repository": {
-        "url": "https://github.com/liu007my/dsh-pet-model-badge"
-      },
-      "metadata": {
-        "category": "pet",
-        "labels": [
-          "model",
-          "cost"
-        ]
-      },
-      "versions": [
-        {
-          "version": "1.4.3",
-          "publishTimestamp": 1796194865,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/liu007my/dsh-pet-model-badge",
-            "commit": "f119ac99bbad5684dadb02428d2f009ea42095d1"
-          },
-          "engines": {
-            "dsh": ">=0.2.2-rc.2"
-          }
-        }
-      ]
-    }
-  ]
+    "format":  1,
+    "title":  {
+                  "en":  "Whale pet model badge",
+                  "zh":  "桌宠模型徽标"
+              },
+    "description":  {
+                        "en":  "Badge extras for the dsh-pet whale pet: live model route status, one-click model switch, deep hide, cloud spend and account balance.",
+                        "zh":  "给 dsh-pet 鲸鱼娘桌宠的边条增强：模型路由实时状态、一键切换模型、深度隐藏、云端开销与账户余额。"
+                    },
+    "metadata":  {
+                     "categories":  {
+                                        "pet":  {
+                                                    "title":  {
+                                                                  "en":  "Pets",
+                                                                  "zh":  "桌宠"
+                                                              }
+                                                }
+                                    },
+                     "labels":  {
+                                    "model":  {
+                                                  "title":  {
+                                                                "en":  "Model",
+                                                                "zh":  "模型"
+                                                            }
+                                              },
+                                    "cost":  {
+                                                 "title":  {
+                                                               "en":  "Cost",
+                                                               "zh":  "计费"
+                                                           }
+                                             }
+                                }
+                 },
+    "plugins":  [
+                    {
+                        "name":  "dsh-pet-model-badge",
+                        "title":  {
+                                      "en":  "Pet model badge",
+                                      "zh":  "桌宠模型徽标"
+                                  },
+                        "description":  {
+                                            "en":  "Shows which model the whale pet is really using, switches it in one click, deep-hides the pet, and meters the cloud spend it causes.",
+                                            "zh":  "显示鲸鱼娘真正在用的模型、一键切换、深度隐藏，并计量它造成的云端开销。"
+                                        },
+                        "icon":  "icons/dsh-pet-model-badge.svg",
+                        "author":  "liu007my",
+                        "homepage":  "https://github.com/liu007my/dsh-pet-model-badge#readme",
+                        "repository":  {
+                                           "url":  "https://github.com/liu007my/dsh-pet-model-badge"
+                                       },
+                        "metadata":  {
+                                         "category":  "pet",
+                                         "labels":  [
+                                                        "model",
+                                                        "cost"
+                                                    ]
+                                     },
+                        "versions":  [
+                                         {
+                                             "version":  "1.4.3",
+                                             "publishTimestamp":  1796194865,
+                                             "source":  {
+                                                            "type":  "git",
+                                                            "url":  "https://github.com/liu007my/dsh-pet-model-badge",
+                                                            "commit":  "37b2435514a9df0b57b4d09bce600cf2938c1679"
+                                                        },
+                                             "engines":  {
+                                                             "dsh":  "\u003e=0.2.2-rc.2"
+                                                         }
+                                         }
+                                     ]
+                    }
+                ]
 }
