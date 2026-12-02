@@ -71,6 +71,38 @@ dsh plugin --profile <profile> add github:liu007my/dsh-pet-model-badge
 - 余额数据来自桌宠的周期查询（默认 30 分钟），不点刷新时可能是旧值。
 - 边条宽度自适应，但嵌套在 DSH 的 `shell.overlay` 中，需 `createPortal` 到 `body` 才能正确固定定位。
 
+## 相关项目
+
+- **[dsh-pet](https://github.com/PC2005-cloud/dsh-pet)** —— 上游依赖，DSH 桌面宠物（鲸鱼娘）。配合本插件的效果见上方示意图；插件只负责在它旁边挂一条模型 / 开销边条，离开 dsh-pet 无法独立工作。安装顺序请先装 dsh-pet，再装本插件。
+
+## 如何被收录到 DSH Plugin Hub
+
+DSH 插件市场（[dsh-plugin.org](https://dsh-plugin.org/)）是定期扫描 GitHub 仓库自动生成的索引站，不需要发邮件投稿，判断依据全部来自仓库自身的信号。下面这些条件缺任意一项，仓库就不会进入收录列表。
+
+| 检查项 | 要求 | 本仓库 |
+|---|---|---|
+| 仓库公开 | public 且非归档 | ✅ |
+| GitHub topic | 必须含 `dsh-plugin` | ✅ 已加 `dsh-plugin` / `deepseek-harness` / `desktop` / `plugin` / `web` |
+| README 安装命令 | 完整可复制的 `dsh plugin ... add ...` | ✅ 见「安装」 |
+| README 收录声明 | 必须含指向 dsh-plugin.org 的授权行 | ✅ 见下方 |
+| `package.json` | 位于仓库根目录 | ✅ |
+| 插件入口 | 导出 `apply(ctx)` | ✅ `index.js` |
+| 信任信号 | 许可证、支持的 profile、DSH 版本、权限说明 | ✅ MIT / `desktop`·`web` / ≥ 0.2.2-rc.2 |
+
+**收录声明**（官方要求此行逐字保留，缺少即不收录）：
+
+本项目授权 [DSH Plugin](https://dsh-plugin.org/) 收录本仓库，并在该站展示插件信息。
+
+登记流程：
+
+1. 仓库保持公开，并在仓库设置里添加 topic `dsh-plugin`（没有这一项一定不会被扫到）。
+2. README 写清安装命令、许可证、兼容的 DSH 版本——这三项是站点的卡片信息来源。
+3. 到 [提交页](https://dsh-plugin.org/zh/submit) 登记一次：仓库地址、一句话价值、能力分类、安装命令、截图、补充说明。本插件的分类填「界面与体验」。
+4. 审核通过后站点自动生成条目并定期刷新，Star / 更新时间随仓库同步；之后用户可在 DSH 的「设置 → 插件市场」里搜索「桌宠模型徽标」直接安装。
+5. 想在自己的 README 放收录徽章，可从提交页复制代码，把链接换成本插件在站内的详情页地址。
+
+被跳过的常见原因：仓库非公开、缺 `dsh-plugin` topic、README 没有安装命令、入口未导出 `apply(ctx)`、根目录缺 `package.json`。
+
 ## 许可
 
 MIT
