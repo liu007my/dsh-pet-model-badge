@@ -44,7 +44,13 @@ dsh plugin --profile <profile> add github:liu007my/dsh-pet-model-badge
 
 **方式三：离线包**
 
-从 [Releases](https://github.com/liu007my/dsh-pet-model-badge/releases) 下载 `dsh-pet-model-badge-1.4.3.tgz`，再按桌面应用的本地包方式安装；内容与索引源一致（`package/` 下 9 个文件）。
+从 [Releases](https://github.com/liu007my/dsh-pet-model-badge/releases) 下载 `dsh-pet-model-badge-1.4.3.tgz`，按本地 tarball 添加：
+
+```sh
+dsh plugin --profile <profile> add file:<tgz 绝对路径>
+```
+
+`dsh plugin` 会把参数原样转发给 pnpm，pnpm 支持 `file:` 指向的本地 tarball。附件与 tag `v1.4.3` 的代码文件逐字节相同（`package/` 下 9 个文件）。
 
 > **两种安装路径的依赖不一样**：从索引源安装 git 源时底层是 `git+https://…#<commit>`，pnpm 需要调用本机 `git` 可执行文件，机器上没装 git 会卡在这一步；而 `github:` 简写一般由 pnpm 走 codeload tarball 下载，通常不需要 git。装不上时先确认 `git --version` 能跑。
 
