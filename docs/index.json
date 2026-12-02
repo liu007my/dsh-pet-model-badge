@@ -59,11 +59,11 @@
       "versions": [
         {
           "version": "1.4.3",
-          "publishTimestamp": 1796194800,
+          "publishTimestamp": 1796194865,
           "source": {
             "type": "git",
             "url": "https://github.com/liu007my/dsh-pet-model-badge",
-            "commit": "<40位commit SHA>"
+            "commit": "f119ac99bbad5684dadb02428d2f009ea42095d1"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.2"
