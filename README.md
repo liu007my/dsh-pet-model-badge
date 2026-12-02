@@ -1,5 +1,7 @@
 # 桌宠模型徽标（dsh-pet-model-badge）
 
+[![release](https://img.shields.io/github/v/release/liu007my/dsh-pet-model-badge)](https://github.com/liu007my/dsh-pet-model-badge/releases) [![license](https://img.shields.io/github/license/liu007my/dsh-pet-model-badge?color=orange)](https://github.com/liu007my/dsh-pet-model-badge/blob/main/LICENSE) [![dsh](https://img.shields.io/badge/DSH-%E2%89%A5%200.2.2--rc.2-8A2BE2)](https://github.com/PC2005-cloud/dsh-pet)
+
 给 [dsh-pet](https://github.com/PC2005-cloud/dsh-pet) 鲸鱼娘桌宠加一条两行式边条，解决三件事：**她到底在用哪个模型**、**一键换/藏**、**她偷偷花了多少钱**。
 
 ```
