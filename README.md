@@ -40,7 +40,13 @@ https://liu007my.github.io/dsh-pet-model-badge/index.json
 dsh plugin --profile <profile> add github:liu007my/dsh-pet-model-badge
 ```
 
-需要锁定版本时在末尾加 `#<commit-sha>`，例如 `#f119ac99bbad5684dadb02428d2f009ea42095d1`。
+需要锁定版本时在末尾加 `#<commit-sha>`，例如 `#c1747a0f9578cad126cd73ee15d6ae0fa3ec8c79`（与 `docs/index.json` 里 pin 的是同一个提交，即 v1.4.3）。
+
+**方式三：离线包**
+
+从 [Releases](https://github.com/liu007my/dsh-pet-model-badge/releases) 下载 `dsh-pet-model-badge-1.4.3.tgz`，再按桌面应用的本地包方式安装；内容与索引源一致（`package/` 下 9 个文件）。
+
+> **两种安装路径的依赖不一样**：从索引源安装 git 源时底层是 `git+https://…#<commit>`，pnpm 需要调用本机 `git` 可执行文件，机器上没装 git 会卡在这一步；而 `github:` 简写一般由 pnpm 走 codeload tarball 下载，通常不需要 git。装不上时先确认 `git --version` 能跑。
 
 `<profile>`：桌面应用填 `desktop`，`dsh web` 填 `web`。装完刷新页面（或重启应用）。
 
@@ -72,6 +78,7 @@ dsh plugin --profile <profile> add github:liu007my/dsh-pet-model-badge
 - 深度隐藏通过 `PUT /config` 整份写入实现，会重置桌宠其他用户层设置（物理参数、表情包等）为默认值。
 - 余额数据来自桌宠的周期查询（默认 30 分钟），不点刷新时可能是旧值。
 - 边条宽度自适应，但嵌套在 DSH 的 `shell.overlay` 中，需 `createPortal` 到 `body` 才能正确固定定位。
+- 从索引源安装等于走 git 源，要求本机有 `git`；`github:` 简写走 tarball 通常不需要。详见「安装」里的说明。
 
 ## 相关项目
 
@@ -79,7 +86,7 @@ dsh plugin --profile <profile> add github:liu007my/dsh-pet-model-badge
 
 ## 如何被收录到 DSH Plugin Hub
 
-DSH 插件市场（[dsh-plugin.org](https://dsh-plugin.org/)）是定期扫描 GitHub 仓库自动生成的索引站，不需要发邮件投稿，判断依据全部来自仓库自身的信号。下面这些条件缺任意一项，仓库就不会进入收录列表。
+DSH 插件市场（[dsh-plugin.org](https://dsh-plugin.org/)）是定期扫描 GitHub 仓库自动生成的索引站，不需要发邮件投稿，判断依据全部来自仓库自身的信号。下面这些条件是按站点[提交页说明](https://dsh-plugin.org/zh/submit)整理的，**具体规则以站点当前说明为准**（站点可能调整）；缺任意一项，仓库不会进入收录列表。
 
 | 检查项 | 要求 | 本仓库 |
 |---|---|---|
