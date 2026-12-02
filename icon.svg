@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Pet model badge">
+  <rect x="3" y="3" width="58" height="58" rx="14" fill="#12121a"/>
+  <rect x="10" y="18" width="44" height="28" rx="8" fill="none" stroke="#5a96ff" stroke-width="3"/>
+  <g fill="#5a96ff">
+    <rect x="22" y="12" width="4" height="9" rx="2"/>
+    <rect x="30" y="12" width="4" height="9" rx="2"/>
+    <rect x="38" y="12" width="4" height="9" rx="2"/>
+    <rect x="22" y="43" width="4" height="9" rx="2"/>
+    <rect x="30" y="43" width="4" height="9" rx="2"/>
+    <rect x="38" y="43" width="4" height="9" rx="2"/>
+  </g>
+  <circle cx="26" cy="31" r="3.4" fill="#cfe0ff"/>
+  <circle cx="38" cy="31" r="3.4" fill="#cfe0ff"/>
+</svg>

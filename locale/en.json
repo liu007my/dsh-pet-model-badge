@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Pet model badge",
+    "description": "Shows which model the whale pet is using and switches its whisper and chat models in one click."
+  }
+}

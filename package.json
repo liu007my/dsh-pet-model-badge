@@ -1,0 +1,56 @@
+{
+  "name": "dsh-pet-model-badge",
+  "version": "1.4.3",
+  "type": "module",
+  "description": "Badge for the dsh-pet whale pet: live model route status, one-click model switching, deep hide, cloud spend and account balance.",
+  "license": "MIT",
+  "author": {
+    "name": "liu007my",
+    "url": "https://github.com/liu007my"
+  },
+  "homepage": "https://github.com/liu007my/dsh-pet-model-badge#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/liu007my/dsh-pet-model-badge.git"
+  },
+  "bugs": {
+    "url": "https://github.com/liu007my/dsh-pet-model-badge/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "desktop-pet",
+    "pet",
+    "whale",
+    "model-switcher",
+    "cost"
+  ],
+  "engines": {
+    "dsh": ">=0.2.2-rc.2"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}
