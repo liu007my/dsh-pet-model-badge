@@ -20,9 +20,25 @@
 
 ## 安装
 
-```sh
-dsh plugin --profile <profile> add dsh-pet-model-badge
+本插件未发布到 npm，`dsh plugin ... add dsh-pet-model-badge` 会把包名原样交给 pnpm 去 npm registry 解析，必然报 `ERR_PNPM_FETCH_404`。请用下面任一方式。
+
+**方式一：索引源（推荐，图形界面）**
+
+DSH →「插件」→「实验性插件」→「自定义插件市场」→「发现」→「添加索引源」，粘贴：
+
 ```
+https://liu007my.github.io/dsh-pet-model-badge/index.json
+```
+
+添加后市场中即出现「桌宠模型徽标」，点安装即可。
+
+**方式二：命令行直接指向 Git 仓库**
+
+```sh
+dsh plugin --profile <profile> add github:liu007my/dsh-pet-model-badge
+```
+
+需要锁定版本时在末尾加 `#<commit-sha>`，例如 `#f119ac99bbad5684dadb02428d2f009ea42095d1`。
 
 `<profile>`：桌面应用填 `desktop`，`dsh web` 填 `web`。装完刷新页面（或重启应用）。
 
